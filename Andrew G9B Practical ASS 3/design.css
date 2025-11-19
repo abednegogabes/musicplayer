@@ -1,0 +1,321 @@
+body{
+    font-family: "nunito";
+    background: #eeeeee;
+ }
+ 
+ 
+ h1{
+    text-align: center;
+    font-weight: 300;
+ }
+ 
+ 
+ .topbar{
+    background-color: #008000;
+ }
+ 
+ 
+    ul {
+ list-style-type: none;
+ overflow: hidden;
+ }
+ 
+ 
+ li {
+ float: left;
+ }
+ 
+ 
+ li a {
+   
+ display: block;
+ color: white ;
+ text-align: center;
+ padding: 16px 16px;
+ text-decoration: none;
+ }
+ 
+ 
+ li a:hover {
+ background: #99cc99;
+ color: black;
+ }
+ 
+ 
+ 
+ 
+ img{
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+   
+ }
+ 
+
+ .sidebar {
+      height: 100vh;
+      width: 250px;
+      background-color: #1e1e2f;
+      display: flex;
+      flex-direction: column;
+      padding-top: 20px;
+      position: fixed;
+    }
+
+    .sidebar a {
+      padding: 15px 20px;
+      text-decoration: none;
+      color: white;
+      display: block;
+   
+    }
+
+    .sidebar a:hover {
+      background-color: #33334d;
+    }
+
+
+  
+ 
+ 
+ .loginmain{
+    display: flex;
+    gap: 10px;
+    height: 720px;
+ }
+ 
+ 
+ .loginmain>div{
+    width: 50%;
+ }
+ .logintittle{
+    text-align: center;
+    align-content: center;
+    background-color: #008000;
+    color: #ffffff;
+    width: 100%;
+    margin: 100px auto;
+    padding: 30px 20px;
+ }
+ 
+ 
+ .loginframe{
+    width: 100%;
+    background: white;
+    margin: 100px auto;
+    padding: 30px 20px;
+    align-content: center;
+ }
+ 
+ 
+ 
+ 
+ .loginbackground{
+    background-color: white;
+ }
+ 
+ 
+ .loginform{
+    box-sizing : border-box;
+    width: 100%;
+    padding: 10px;
+    font-size: 11pt;
+    margin-bottom: 20px;
+ }
+ 
+ 
+ .loginbutton{
+    background: #008000;
+    color: white;
+    font-size: 11pt;
+    width: 100%;
+    border: none;
+    border-radius: 3px;
+    padding: 10px 20px;
+    cursor: pointer;
+ }
+ 
+ 
+ .loginbutton:hover{
+    background: #99cc99;
+    color: black;
+ }
+ 
+ 
+ .playbutton{
+    background: #008000;
+    color: white;
+    font-size: 11pt;
+    width: 100%;
+    border: none;
+    border-radius: 3px;
+    padding: 10px 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+ }
+ 
+ 
+ .playbutton:hover {
+    background: #99cc99;
+    color: black;
+ }
+ 
+ 
+ .favoritebutton{
+    background: #ffffff;
+    color: #008000;
+    font-size: 11pt;
+    width: 100%;
+    border: none;
+    border-radius: 3px;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-color: #008000;
+    border-radius: 1px;
+    border-width: 1px;
+    border-style: solid;
+ }
+ 
+ 
+ .favoritebutton:hover {
+    background: #99cc99;
+    color: black;
+ }
+ 
+ 
+ 
+ 
+ .logoutframe{
+    width: 350px;
+    background: white;
+    margin: 80px auto;
+    padding: 30px 20px;
+    border-color: black;
+    border-radius: 1px;
+    border-width: 1px;
+    border-style: solid;
+ }
+ 
+ 
+ .logoutbutton{
+    background: #008000;
+    color: white;
+    font-size: 11pt;
+    width: 100%;
+    border: none;
+    border-radius: 3px;
+    border-width: 2px;
+    padding: 10px 20px;
+    cursor: pointer;
+ }
+ 
+ 
+ .logoutbutton:hover{
+    background: #99cc99;
+    color: black;
+ }
+ 
+ 
+ .contentmain{
+ background-color: white;
+ }
+ 
+ 
+ .contenttittle{
+ text-align: center;
+       
+ }
+   
+ .contentset{
+ display: flex;
+ gap : 10px;
+ }
+ 
+ 
+ .contentset > div{
+ width: 25%;
+ }
+ 
+ 
+ .contentinside{
+ background-color: rgb(255, 255, 255);
+ padding: 20px;
+ margin-bottom: 10px;
+ border-width: 1px;
+ border-style: dashed;
+ }
+ 
+ 
+ .favoritemain{
+    background-color: white;
+ }
+ 
+ 
+ .favoriteset{
+    display: flex;
+    gap : 10px;
+ }
+  
+ .favoriteset > div{
+ width: 25%;
+ }
+  
+ .favoriteinside{
+ background-color: rgb(255, 255, 255);
+ padding: 20px;
+ margin-bottom: 10px;
+ border-width: 1px;
+ border-style: dashed;
+ }
+
+
+ .audioplayer {
+   width: 360px;
+    background: #ffffff;
+    margin: 80px auto;
+    padding: 30px 0px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.audioplayer > img {
+   width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+audio {
+    width: 100%;
+    outline: none;
+    margin-top: 10px;
+}
+
+.audioplayer>p{
+  text-align: left;
+}
+
+
+.contentmainsidebar{
+   margin-left: 25%;
+}
+
+.sidebar {
+  height: 100vh;
+  width: 200px;
+  list-style: none;
+  background-color: #3097af;
+}
+.sidebar li a {
+  display: block;
+  padding: 25px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-bottom: 1px solid silver;
+  transition: background-color 0.5s;
+}
+.sidebar li a:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
